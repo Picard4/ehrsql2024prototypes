@@ -3,10 +3,6 @@
 
 import os
 
-# Set workspace configuration to help with determinism
-os.environ["PYTHONHASHSEED"] = "42"  # This is probably useless, but I'd have to do a randomness test to confirm...
-os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"  # This is just here to protect me if I forgot to configure the environment variable server-side.
-
 import numpy as np
 import torch
 import random
