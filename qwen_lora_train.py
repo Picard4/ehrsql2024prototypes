@@ -23,7 +23,7 @@ TRAIN_SET_NAME = "train"
 VAL_SET_NAME = "val"
 TEST_SET_NAME = "test"
 
-SEED = 42
+SEED = 1178
 RETRIEVAL_SYSTEM_DIRECTORY = "./retriever_saved"
 
 """Tokenizer Instantiation (and Role String + Jinja modifications)"""
